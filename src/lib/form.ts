@@ -1,10 +1,10 @@
 import { fail, type ActionFailure } from "@sveltejs/kit";
-import type { Recipe } from "$lib/assets/types/recipe";
-import { setRecipeToDatabase } from "$lib/db";
-import type { IngredientDraft } from "$lib/assets/models/IngredientDraft";
-import { toRecipe, type RecipeDraft } from "$lib/assets/models/RecipeDraft";
-import type { NutritionDraft } from "$lib/assets/models/NutritionDraft";
-import type { Nutrition } from "$lib/assets/types/nutrition";
+import type { Recipe } from "#lib/assets/types/recipe.js";
+import { setRecipeToDatabase } from "#lib/db.js";
+import type { IngredientDraft } from "#lib/assets/models/IngredientDraft.js";
+import { toRecipe, type RecipeDraft } from "#lib/assets/models/RecipeDraft.js";
+import type { NutritionDraft } from "#lib/assets/models/NutritionDraft.js";
+import type { Nutrition } from "#lib/assets/types/nutrition.js";
 
 const resolveString = (value: FormDataEntryValue | null): string | undefined => typeof value === 'string' ? value : undefined
 

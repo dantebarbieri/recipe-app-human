@@ -1,6 +1,6 @@
-import type { Recipe } from "$lib/assets/types/recipe";
-import type { IngredientDraft } from "$lib/assets/models/IngredientDraft";
-import { toNutrition, type NutritionDraft } from "$lib/assets/models/NutritionDraft";
+import type { Recipe } from "#lib/assets/types/recipe.js";
+import type { IngredientDraft } from "#lib/assets/models/IngredientDraft.js";
+import { toNutrition, type NutritionDraft } from "#lib/assets/models/NutritionDraft.js";
 
 export type RecipeDraft = {
     slug?: string;

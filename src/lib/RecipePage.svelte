@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { Recipe } from '$lib/assets/types/recipe';
-	import { formatTime, toVulgar, vulgarString } from '$lib/util';
+	import type { Recipe } from '#lib/assets/types/recipe.js';
+	import { formatTime, toVulgar, vulgarString } from '#lib/util.js';
 
 	interface Props {
 		recipe: Recipe;
@@ -42,7 +42,7 @@
 <h2 id="ingredients">Ingredients</h2>
 <ul>
 	{#each recipe.ingredients as ingredient}
-		{const vulgar = toVulgar(ingredient.quantity)}
+		{const vulgar = $derived(toVulgar(ingredient.quantity))}
 		<li>{vulgar ? vulgarString(vulgar) : ingredient.quantity} {ingredient.unit} {ingredient.name}</li>
 	{/each}
 </ul>

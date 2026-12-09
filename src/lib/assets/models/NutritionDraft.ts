@@ -1,4 +1,4 @@
-import type { Nutrition } from "$lib/assets/types/nutrition";
+import type { Nutrition } from "#lib/assets/types/nutrition.js";
 
 export type NutritionDraft = {
     servings?: number;

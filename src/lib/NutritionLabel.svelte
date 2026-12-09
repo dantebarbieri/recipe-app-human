@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { NutritionDailyValues, roundCalories, roundCarbs, roundCholesterol, roundFat, roundProtein, roundSodium, roundWeight } from "$lib/util";
+	import { NutritionDailyValues, roundCalories, roundCarbs, roundCholesterol, roundFat, roundProtein, roundSodium, roundWeight } from "#lib/util.js";
 	import type { Nutrition } from "./assets/types/nutrition";
 	import { toVulgar, vulgarString } from "./util";
 

@@ -1,17 +1,15 @@
 import { compileSchema, type SchemaNode } from "json-schema-library";
 import fs, { constants } from 'fs/promises';
-import nutritionJsonSchema from '$lib/assets/schemas/nutrition.schema.json';
-import recipeJsonSchema from "$lib/assets/schemas/recipe.schema.json";
-import { type Recipe } from '$lib/assets/types/recipe'
-import { env } from "$env/dynamic/private";
+import nutritionJsonSchema from '#lib/assets/schemas/nutrition.schema.json';
+import recipeJsonSchema from "#lib/assets/schemas/recipe.schema.json";
+import type { Recipe } from '#lib/assets/types/recipe.js';
+import { RECIPE_DATA_DIR } from "$app/env/private";
 import path from "path";
-import { dev } from "$app/environment";
+import { dev } from "$app/env";
 
 const getDatabasePath = (): string => {
-    const configuredPath = env.RECIPE_DATA_DIR;
-
-    if (configuredPath) {
-        return path.resolve(configuredPath);
+    if (RECIPE_DATA_DIR) {
+        return path.resolve(RECIPE_DATA_DIR);
     }
 
     if (dev) {

@@ -1,4 +1,4 @@
-import { checkRecipeDatabase } from '$lib/db';
+import { checkRecipeDatabase } from '#lib/db.js';
 import type { RequestHandler } from './$types';
 
 export const GET: RequestHandler = async () => {

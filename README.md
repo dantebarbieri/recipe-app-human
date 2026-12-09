@@ -39,4 +39,11 @@ npm run build
 
 You can preview the production build with `npm run preview`.
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+The Dockerfile builds a standalone SvelteKit server with `adapter-node` on Node 24.
+Set `RECIPE_DATA_DIR` to the writable, mounted recipe directory at runtime; it is
+not baked into the image. Behind a reverse proxy, set `ORIGIN` to the public
+origin (including `https://`) if the adapter cannot infer it correctly. An
+incorrect origin causes recipe form submissions to return HTTP 403.
+
+After rebuilding the image, `/health` should return HTTP 204 with the existing
+recipe mount. No recipe data migration is needed.

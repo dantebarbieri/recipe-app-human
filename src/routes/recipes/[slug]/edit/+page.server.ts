@@ -1,7 +1,7 @@
 import type { Actions, PageServerLoad } from './$types';
-import { submit, type FormSubmitResult } from '$lib/form';
+import { submit, type FormSubmitResult } from '#lib/form.js';
 import { error, isActionFailure, redirect, type ActionFailure } from '@sveltejs/kit';
-import { deleteRecipeFromDatabase, getRecipeFromDatabase } from '$lib/db';
+import { deleteRecipeFromDatabase, getRecipeFromDatabase } from '#lib/db.js';
 
 export const load: PageServerLoad = async ({ params }) => {
     const recipe = await getRecipeFromDatabase(params.slug);
