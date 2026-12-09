@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { Recipe } from '$lib/assets/types/recipe';
-	import { roundCalories } from '$lib/util';
+	import type { Recipe } from '#lib/assets/types/recipe.js';
+	import { roundCalories } from '#lib/util.js';
 
 	interface Props {
 		recipe: Recipe;

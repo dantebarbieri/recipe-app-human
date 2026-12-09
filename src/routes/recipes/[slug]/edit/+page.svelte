@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { Recipe } from '$lib/assets/types/recipe.js';
-	import RecipeEditForm from '$lib/RecipeEditForm.svelte';
+	import type { Recipe } from '#lib/assets/types/recipe.js';
+	import RecipeEditForm from '#lib/RecipeEditForm.svelte';
 
 	let { data, form } = $props();
 

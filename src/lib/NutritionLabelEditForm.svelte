@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { NutritionDailyValues } from '$lib/util';
-	import { type NutritionDraft } from '$lib/assets/models/NutritionDraft';
+	import { NutritionDailyValues } from '#lib/util.js';
+	import { type NutritionDraft } from '#lib/assets/models/NutritionDraft.js';
 	interface Props {
 		nutritionDraft: NutritionDraft;
 	}

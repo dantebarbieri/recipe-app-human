@@ -1,5 +1,5 @@
 import type { Actions, PageServerLoad } from './$types';
-import { submit, type FormSubmitResult } from '$lib/form';
+import { submit, type FormSubmitResult } from '#lib/form.js';
 import { isActionFailure, redirect, type ActionFailure } from '@sveltejs/kit';
 
 export const load: PageServerLoad = async ({ params }) => ({ slug: params.slug });

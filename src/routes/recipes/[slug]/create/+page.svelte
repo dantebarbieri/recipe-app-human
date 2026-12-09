@@ -1,5 +1,5 @@
 <script lang="ts">
-	import RecipeEditForm from '$lib/RecipeEditForm.svelte';
+	import RecipeEditForm from '#lib/RecipeEditForm.svelte';
 
 	let { data, form } = $props();
 </script>

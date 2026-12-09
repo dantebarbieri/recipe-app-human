@@ -1,9 +1,9 @@
 <script lang="ts">
-	import type { RecipeDraft } from '$lib/assets/models/RecipeDraft';
-	import type { IngredientDraft } from '$lib/assets/models/IngredientDraft';
-	import type { FormErrors } from '$lib/form';
-	import NutritionLabelEditForm from '$lib/NutritionLabelEditForm.svelte';
-	import { EMPTY_NUTRITION, type NutritionDraft } from '$lib/assets/models/NutritionDraft';
+	import type { RecipeDraft } from '#lib/assets/models/RecipeDraft.js';
+	import type { IngredientDraft } from '#lib/assets/models/IngredientDraft.js';
+	import type { FormErrors } from '#lib/form.js';
+	import NutritionLabelEditForm from '#lib/NutritionLabelEditForm.svelte';
+	import { EMPTY_NUTRITION, type NutritionDraft } from '#lib/assets/models/NutritionDraft.js';
 
 	interface Props {
 		mode: 'create' | 'edit';
